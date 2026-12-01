@@ -80,21 +80,6 @@ git clone https://github.com/malikhamza912/sequel.git ~/.codex/skills/sequel
 git clone https://github.com/malikhamza912/sequel.git ~/.cursor/skills/sequel
 ```
 
-### Gemini CLI
+## About
 
-```sh
-git clone https://github.com/malikhamza912/sequel.git ~/.gemini/skills/sequel
-```
-
-### GitHub Copilot CLI
-
-```sh
-git clone https://github.com/malikhamza912/sequel.git ~/.copilot/skills/sequel
-```
-
-### OpenCode
-
-```sh
-git clone https://github.com/malikhamza912/sequel.git ~/.config/opencode/skills/sequel
-```
-
+This repository contains Sequel’s portable Agent Skill and its installation guide. The skill has no external dependencies; it packages the handoff workflow in a single `SKILL.md` file.
