@@ -13,7 +13,7 @@ You’ve been building a project with an AI coding agent for days. The current c
 
 Moving to a new chat usually means writing a knowledge transfer by hand, copying it across, then explaining what the next agent should do.
 
-Sequel makes that transition a one-word workflow. Send **Sequel** or **sequel** by itself. Sequel records the project and conversation from the original goal through the exact stopping point, then prepares the next chat to continue.
+Sequel makes that transition a one-word workflow. Send **Sequel** or **sequel** by itself. Sequel records the project and conversation from the original goal through the exact stopping point, then prepares a copy-ready handoff for you to paste into a new chat.
 
 ## What Sequel carries forward
 
@@ -35,12 +35,11 @@ Unfinished work stays unfinished in the transfer. The next chat receives the rea
 ```mermaid
 flowchart LR
     A[Long-running project chat] --> B[Detailed Sequel transfer]
-    B --> C{Can the agent create a new project chat?}
-    C -->|Yes| D[New chat starts with the transfer]
-    C -->|No| E[Copy-ready transfer and kickoff prompt]
+    B --> C[User creates a new chat]
+    C --> D[Paste transfer and continue]
 ```
 
-When Codex chat controls are available, Sequel can start a fresh chat in the same identifiable project with the transfer as its opening prompt. Other agents return the transfer and kickoff prompt together as one block to paste into a new chat.
+Sequel returns the complete transfer and next-agent instructions together as one copy-ready block. You create the new chat yourself and paste the block as its opening message.
 
 ## Trigger
 
@@ -60,12 +59,18 @@ Do not add punctuation or other words. Mentioning Sequel in a sentence is not th
 
 ## Install
 
-Run the command for your agent, then start a new session if Sequel does not appear.
+Run the command for your agent to install Sequel. To update an existing clone, run the matching pull command below. Start a new agent session if the updated skill does not appear.
 
 ### Claude Code
 
 ```sh
 git clone https://github.com/malikhamza912/sequel.git ~/.claude/skills/sequel
+```
+
+Update an existing installation:
+
+```sh
+git -C ~/.claude/skills/sequel pull
 ```
 
 ### Codex
@@ -74,10 +79,22 @@ git clone https://github.com/malikhamza912/sequel.git ~/.claude/skills/sequel
 git clone https://github.com/malikhamza912/sequel.git ~/.codex/skills/sequel
 ```
 
+Update an existing installation:
+
+```sh
+git -C ~/.codex/skills/sequel pull
+```
+
 ### Cursor
 
 ```sh
 git clone https://github.com/malikhamza912/sequel.git ~/.cursor/skills/sequel
+```
+
+Update an existing installation:
+
+```sh
+git -C ~/.cursor/skills/sequel pull
 ```
 
 ## About
